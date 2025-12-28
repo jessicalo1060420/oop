@@ -1,0 +1,120 @@
+/* 全局設定 */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-color: #646cff;
+  --react-color: #61dafb;
+  --bg-color: #f5f5f5;
+  --card-bg: #fff;
+  --text-muted: #888;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: #333;
+}
+
+/* 容器置中 */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: filter 0.3s, transform 0.3s;
+  will-change: filter, transform;
+  cursor: pointer;
+  border-radius: 12px;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em var(--primary-color)aa);
+  transform: scale(1.05);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em var(--react-color)aa);
+}
+
+/* 旋轉動畫 */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* 卡片 */
+.card {
+  background-color: var(--card-bg);
+  padding: 2em;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px var(--shadow);
+}
+
+/* 文字顏色 */
+.read-the-docs {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+.read-the-docs:hover {
+  color: var(--primary-color);
+}
+
+/* 響應式 Logo */
+@media (max-width: 768px) {
+  .logo {
+    height: 4em;
+    padding: 1em;
+  }
+}
+
+/* 按鈕預設樣式 */
+button {
+  padding: 0.6em 1.2em;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(90deg, var(--primary-color), var(--react-color));
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.3s, transform 0.3s;
+}
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* 表單元素 */
+input, select, textarea {
+  width: 100%;
+  padding: 0.8em 1em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 8px var(--primary-color)33;
+}
